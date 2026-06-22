@@ -11,7 +11,7 @@ dependencies:
   image: ^4.2.0
 
   # PDF generation
-  pdf: ^3.11.1
+  pdf: ^3.13.0
 
   # Archive/ZIP
   archive: ^4.0.9
